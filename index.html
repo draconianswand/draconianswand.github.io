@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draconia's wand</title>
+<meta name="description" content="Draconia's wand — 多语言 Discord 翻译 bot，MiniMax 驱动，跨频道互译。">
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --line:#21262d;
+    --fg:#e6edf3; --dim:#8b949e; --accent:#a371f7; --accent2:#58a6ff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--fg);
+    font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    display:flex; align-items:center; justify-content:center; min-height:100vh; padding:32px 20px;
+  }
+  .wrap{width:100%; max-width:760px}
+  .card{
+    background:var(--panel); border:1px solid var(--line); border-radius:16px;
+    padding:40px 36px; box-shadow:0 20px 60px rgba(0,0,0,.35);
+  }
+  .badge{
+    display:inline-flex; align-items:center; gap:8px; font-size:13px; letter-spacing:.4px;
+    color:var(--dim); border:1px solid var(--line); border-radius:999px; padding:5px 13px; margin-bottom:22px;
+  }
+  .dot{width:7px;height:7px;border-radius:50%;background:#3fb950;box-shadow:0 0 8px #3fb950}
+  h1{margin:0 0 6px; font-size:34px; line-height:1.25; letter-spacing:-.5px}
+  .sub{margin:0 0 26px; color:var(--dim); font-size:15px}
+  .lede{margin:0 0 30px; font-size:16.5px; color:#c9d1d9}
+  h2{margin:32px 0 12px; font-size:15px; text-transform:uppercase; letter-spacing:1.2px; color:var(--dim); font-weight:600}
+  ul{margin:0; padding-left:20px; color:#c9d1d9}
+  li{margin:7px 0}
+  code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:13.5px;
+    background:#0d1117; border:1px solid var(--line); border-radius:6px; padding:1px 6px; color:var(--accent2);
+  }
+  .langs{display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 4px}
+  .lang{
+    border:1px solid var(--line); border-radius:8px; padding:6px 13px; font-size:14px; color:#c9d1d9;
+    background:#0d1117;
+  }
+  .lang b{color:var(--accent); font-weight:600}
+  hr{border:0; border-top:1px solid var(--line); margin:34px 0 24px}
+  footer{color:var(--dim); font-size:13.5px}
+  a{color:var(--accent2); text-decoration:none}
+  a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <div class="badge"><span class="dot"></span>运行中 · 阿里云 香港</div>
+
+    <h1>Draconia's wand</h1>
+    <p class="sub">多语言 Discord 翻译 bot · AltBot 式跨频道互译</p>
+
+    <p class="lede">
+      同一 topic 下的多个语言频道自动互译：英文频道的消息会出现在韩语、日语、中文频道里，
+      以<b>原作者的身份</b>显示，只保留译文本身。
+    </p>
+
+    <h2>支持语言</h2>
+    <div class="langs">
+      <span class="lang"><b>EN</b> English</span>
+      <span class="lang"><b>KO</b> 한국어</span>
+      <span class="lang"><b>JA</b> 日本語</span>
+      <span class="lang"><b>ZH</b> 中文</span>
+    </div>
+
+    <h2>特点</h2>
+    <ul>
+      <li>翻译引擎 <code>MiniMax M3.1-Flash</code>，保留 markdown、代码块、链接与 @提及</li>
+      <li>译文显示为原作者 + 原头像 + APP 徽章，与 AltBot 观感一致</li>
+      <li>服务过载自动重试（指数退避 + 冷却），失败时改投原文，绝不丢消息</li>
+      <li>支持 <code>/draconia</code> 命令组：绑定频道、查看状态、登记 webhook</li>
+    </ul>
+
+    <hr>
+    <footer>
+      这个页面由 <a href="https://github.com/draconianswand/draconianswand.github.io">GitHub Pages</a> 托管 ·
+      域名 <code>draconianswand.github.io</code>（免费、永久、自带 HTTPS）<br>
+      需要换内容？直接改仓库里的 <code>index.html</code> 提交即可。
+    </footer>
+  </div>
+</div>
+</body>
+</html>
